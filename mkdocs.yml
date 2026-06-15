@@ -1,0 +1,30 @@
+site_name: DataMuncher
+site_url: https://example.com/datamuncher
+repo_url: https://github.com/VostroUtente/corso-tech-writing
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: it
+  palette:
+    # Modalità scura automatica (perché siamo dev)
+    scheme: slate
+    primary: teal
+    accent: purple
+  features:
+    - navigation.expand # Menu espansi di default
+    - navigation.top # Tasto "Torna su"
+
+markdown_extensions:
+  - admonition # Necessaria per visualizzare correttamente le admonitions
+
+# Qui definiamo l'Architettura (La Sidebar)
+nav:
+  - Home: index.md
+  - Tutorials:
+      - 'Per Iniziare': tutorials/getting-started.md
+  - Reference:
+      - 'Opzioni Configurazione': references/config-options.md
+      - 'Troubleshooting': references/troubleshooting.md
+  - Guides:
+      - 'Aggiungere Sorgenti': guides/adding-data-sources.md
